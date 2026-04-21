@@ -1,0 +1,36 @@
+MLOps Reference Guide
+
+MLOps is the practice of applying DevOps principles to machine learning systems.
+
+Key MLOps concepts:
+- Model serving: Deploying ML models as REST APIs using frameworks like FastAPI or Flask
+- CI/CD for ML: Automating testing, building, and deploying ML models using tools like GitHub Actions
+- Model monitoring: Tracking model performance, data drift, and prediction quality using tools like Prometheus and Grafana
+- Feature stores: Centralized repositories for storing and serving ML features
+- Model registry: Versioned storage for trained ML models using tools like MLflow
+- Data pipelines: Automated workflows for ingesting and transforming data using Apache Airflow
+
+Key MLOps tools:
+- Docker: Containerization for consistent model deployment
+- Kubernetes: Container orchestration for scaling ML workloads
+- MLflow: Experiment tracking and model registry
+- Apache Airflow: Pipeline orchestration and scheduling
+- Prometheus: Metrics collection and monitoring
+- Grafana: Dashboard visualization for ML metrics
+- ChromaDB: Vector database for storing embeddings
+- Hugging Face: Pre-trained model repository and inference
+
+Cybersecurity concepts:
+- MITRE ATT&CK: Framework mapping real-world attacker tactics and techniques
+- SIEM: Security Information and Event Management for log aggregation and alerting
+- SOAR: Security Orchestration Automation and Response for automated incident response
+- Zero Trust: Security model requiring verification for every access request
+- KQL: Kusto Query Language used in Microsoft Sentinel for log analysis
+- Incident response: Structured approach to detecting, containing, and recovering from security incidents
+
+AWS services:
+- SageMaker: Managed ML platform for training and deploying models
+- ECR: Elastic Container Registry for storing Docker images
+- App Runner: Fully managed service for deploying containerized applications
+- CloudWatch: Monitoring and observability service for AWS resources
+- IAM: Identity and Access Management for controlling AWS access
